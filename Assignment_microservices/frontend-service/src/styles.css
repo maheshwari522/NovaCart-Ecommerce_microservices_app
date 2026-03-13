@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #f6f3ec, #ece5d9 55%, #e8dfcf);
+  color: #101113;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.card {
+  @apply rounded-2xl border border-black/10 bg-white/80 shadow-sm backdrop-blur;
+}
+
+.btn-primary {
+  @apply rounded-xl bg-ember px-4 py-2 text-sm font-semibold text-white transition hover:opacity-90;
+}
+
+.input {
+  @apply w-full rounded-xl border border-black/15 bg-white px-3 py-2 text-sm outline-none focus:border-ember;
+}
